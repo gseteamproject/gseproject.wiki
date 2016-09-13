@@ -1,5 +1,3 @@
-# Links:
-
 [Project Management WebApp Trello] (https://trello.com/b/FCk6S2QY/gseteam-project)
 
 [Technical Requirements] (https://drive.google.com/open?id=0BzxEHyWBNVFHTjY2QmI3bDQyQTQ)
