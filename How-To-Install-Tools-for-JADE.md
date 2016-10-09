@@ -18,51 +18,51 @@
 * It is possible to use default settings during installation
 * Eclipse finished it installation
 
-![](https://github.com/gseteamproject/gseproject/blob/img/1/1.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/2.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/3.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/1.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/2.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/3.png)
 
 ## EclEmma Java Code Coverage Installation
 
 * Run Eclipse
 * Select Help/Eclipse Marketplace…
-![](https://github.com/gseteamproject/gseproject/blob/img/1/4.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/4.png)
 * Enter “coverage” in Find field and press Go
 * Select EclEmma Java Code Coverage and press Install
 * Installation continues as Eclipse background process
-![](https://github.com/gseteamproject/gseproject/blob/img/1/5.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/5.png)
 * License agreement
-![](https://github.com/gseteamproject/gseproject/blob/img/1/6.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/6.png)
 * You need to restart Eclipse to finish installation
-![](https://github.com/gseteamproject/gseproject/blob/img/1/7.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/7.png)
 * Select Window->Perspective->Open Perspective>Java Perspective
 * There is Coverage button in tool bar
-![](https://github.com/gseteamproject/gseproject/blob/img/1/8.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/8.png)
 
 ## Java Runtime Environment 1.8 installation
 * Download latest JRE from official site
 * Use default parameters during installation
 * There are all installed JREs in Java installation folder
-![](https://github.com/gseteamproject/gseproject/blob/img/1/9.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/10.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/11.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/9.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/10.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/11.png)
 
 
 ## Git Installation
 * Download installer from official site
 * It is possible to use default settings during installation
-![](https://github.com/gseteamproject/gseproject/blob/img/1/12.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/13.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/12.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/13.png)
 * First setting allow to integrate Git commands into Explorer Context Menu
 * Second setting replace default font in console windows with TrueType font (if you use Windows later 7)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/14.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/15.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/14.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/15.png)
 * Marked setting allows to use Git commands in cmd.exe
-![](https://github.com/gseteamproject/gseproject/blob/img/1/16.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/17.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/16.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/17.png)
 * If you select marked option Git bash will use cmd.exe as console otherwise it uses its own mintty.exe
-![](https://github.com/gseteamproject/gseproject/blob/img/1/18.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/19.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/18.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/19.png)
 * After installation you can run Git with graphical interface with “git gui” command or through Startup menu
-![](https://github.com/gseteamproject/gseproject/blob/img/1/20.png)
-![](https://github.com/gseteamproject/gseproject/blob/img/1/21.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/20.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/1/21.png)
