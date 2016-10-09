@@ -13,11 +13,11 @@
 
 Use-Case diagram shows what Primary-Actor can do with the System
 
-![](https://github.com/gseteamproject/gseproject/blob/img/5/0.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/5/0.png)
 
 ## Use-Case Specification
 
-![](https://github.com/gseteamproject/gseproject/blob/img/3/1.5.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/3/1.5.png)
 
 There are lots of different Use-case Specification templates
 
@@ -25,22 +25,22 @@ There are lots of different Use-case Specification templates
 
 Flow of events can be modelled in several ways. For time-centric views It’s better to use sequence diagram. For flow-centric views it’s better to use activity diagram
 
-![](https://github.com/gseteamproject/gseproject/blob/img/5/2.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/5/2.png)
 
 ## Low-level modelling (1). Block-agent
 
 Class diagrams can be used to model structure of the application
 
-![](https://github.com/gseteamproject/gseproject/blob/img/5/3.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/5/3.png)
 
 ## Low-level modelling (2). Dummy-agent
 
 
-![](https://github.com/gseteamproject/gseproject/blob/img/5/4.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/5/4.png)
 
 ## Low-level modelling (3). Block-state-message
 
-![](https://github.com/gseteamproject/gseproject/blob/img/5/5.png)
+![](https://github.com/gseteamproject/gseproject/wiki/img/5/5.png)
 
 ## Conclusion
 
